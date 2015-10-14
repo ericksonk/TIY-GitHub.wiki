@@ -1,6 +1,6 @@
 ***How do I make API requests?
 * What is the base URL for all requests?
-`https://openapi.etsy.com/v2` (???)
+`https://openapi.etsy.com/v2`
 
 * Are there any headers or query parameters required? What kind of response should I expect?
 `api_key` (string), `method` (string), `limit` (int), `offset` (int), `fields` (array/string), `includes` (array/string), `callback` (string)
