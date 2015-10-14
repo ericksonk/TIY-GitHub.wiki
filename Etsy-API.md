@@ -15,3 +15,17 @@
 * How can I authenticate my request? (what methods)
   - For write access and for accessing private user data, an OAuth access token is required. Your application key is required to start the OAuth authentication process.
   - New users register an application and receive a provisional API key upon signup. These keys have full access to resources in the Etsy API, however they are restricted to allow authentication only for the user who registered the application.
+
+Here's another batch of questions to guide your research on the Etsy API. Chances are high that you'll get asked these questions in class tomorrow or that you'll need them for your homework.
+
+What Resource in the API represents...
+an individual product?
+a group or collection of products?
+images associated with a product?
+sizes and colors for a product?
+What actions and endpoints exist for each of these Resources?
+What parameters do each endpoint require or accept?
+What fields are returned for each Resource, specifically:
+an individual product?
+a group or collection of products?
+What additional fields can be requested for each?
